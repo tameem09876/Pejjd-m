@@ -10,7 +10,7 @@ export default [
 
         token: process.env.token1,
 
-        selfDeaf: false,
+        selfDeaf: true,
 
         autoReconnect: {
 
