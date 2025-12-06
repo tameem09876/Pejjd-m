@@ -2,34 +2,34 @@
 
 export default [
 
-    {
+ {
 
-        channelId: "1414845507766845542",
+ channelId: "1414845507766845542",
 
-        serverId: "766953289409232896",
+ serverId: "766953289409232896",
 
-        token: process.env.token1,
+ token: process.env.token1,
 
-        selfDeaf: true,
+ selfDeaf: false,
 
-        autoReconnect: {
+ autoReconnect: {
 
-            enabled: true,
+ enabled: true,
 
-            delay: 5, // ثواني
+ delay: 5, // ثواني
 
-            maxRetries: 5,
+ maxRetries: 5,
 
-        },
+ },
 
-        presence: {
+ presence: {
 
-            status: "idle",
+ status: "idle",
 
-        },
+ },
 
-        selfMute: true,
+ selfMute: false,
 
-    },
+ },
 
-];
+]; 
