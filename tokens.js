@@ -18,7 +18,7 @@ export default [
 
  delay: 30, // ثواني
 
- maxRetries: 5,
+ maxRetries: 30,
 
  },
 
@@ -28,7 +28,7 @@ export default [
 
  },
 
- selfMute: truo,
+ selfMute: true,
 
  },
 
