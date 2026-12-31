@@ -28,7 +28,7 @@ export default [
 
  },
 
- selfMute: false,
+ selfMute: truo,
 
  },
 
