@@ -18,7 +18,7 @@ export default [
 
  delay: 30, // ثواني
 
- maxRetries: 30,
+ maxRetries: 5,
 
  },
 
